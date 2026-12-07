@@ -1,5 +1,7 @@
 # CDP Program Management
 
+**Use the schedule in another app:** [Portable Classic dashboard](portable/README.md). From a checkout, run `python3 portable/build.py` and `cd portable && node verify.cjs` to build and test `program-schedule-portable.zip`. The ZIP contains an empty schedule template, not the demo or an export of anyone’s data.
+
 Version **0.7.1** is a CSV-backed project planning app for Splunk Enterprise. The stable app ID is `cdp_roadmap`. It provides an Overview register, project timeline, shared filters, validation feedback and a Dashboard Studio fallback.
 
 ![Dark roadmap with synthetic sample data](docs/screenshots/roadmap-dark.png)
