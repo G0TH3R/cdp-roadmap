@@ -1,10 +1,23 @@
 # CDP Program Management
 
-Version **0.7.1** is a CSV-backed project planning app for Splunk Enterprise. The stable app ID is `cdp_roadmap`. It provides an Overview register, project timeline, shared filters, validation feedback and a Dashboard Studio fallback.
+Track project activities in Splunk Enterprise. Use **Overview** to see what needs attention, then switch to **Roadmap** to see when the work is scheduled. Both views use the same CSV and retain your filters when you switch tabs.
 
-![Dark roadmap with synthetic sample data](docs/screenshots/roadmap-dark.png)
+## App preview
 
-[Light theme](docs/screenshots/roadmap-light.png) · [Mobile viewport](docs/screenshots/roadmap-mobile.png)
+**Roadmap — when does the work overlap?** Bars show activity spans; diamonds mark milestones. Switch between Fit, Months and Weeks to change the time scale.
+
+![Roadmap timeline with example projects in separate lanes, colored activity bars and milestone diamonds](docs/screenshots/roadmap-light.png)
+
+**Overview — what needs attention?** The summary flags at-risk or blocked activities. The register shows each activity’s status, owner and target date. In this example, two of eight activities need attention. The optional Lookup Editor is unavailable in this capture; the register still works.
+
+![Overview showing five example projects, eight activities, two needing attention, and the activity register](docs/screenshots/overview-register.png)
+
+Both screenshots use the public demo data, not a live project plan. [Dark timeline](docs/screenshots/roadmap-dark.png) · [Mobile timeline](docs/screenshots/roadmap-mobile.png)
+
+## Choose an installation
+
+- **Full app:** [Install CDP Program Management](#install-or-upgrade) (version **0.7.1**, app ID `cdp_roadmap`). Includes the Overview, Roadmap and Dashboard Studio fallback.
+- **Schedule in an existing app:** Follow the [portable Classic dashboard guide](portable/README.md). From a checkout, run `python3 portable/build.py`, then `cd portable && node verify.cjs`. The resulting ZIP includes an empty CSV template, not the demo records.
 
 ## Features
 
